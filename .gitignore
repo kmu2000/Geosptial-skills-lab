@@ -1,0 +1,7 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Local documents (source material, not needed on the site)
+advertisement.docx
